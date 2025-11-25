@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048</title>
+  </head>
+  <body>
+    <div id="app">
+            <div class="container">
+        <header class="header">
+          <h1>2048</h1>
+          <div class="scores">
+            <div class="score-container">
+              <div class="score-label">Score</div>
+              <div id="score" class="score">0</div>
+            </div>
+            <div class="score-container">
+              <div class="score-label">Best</div>
+              <div id="best-score" class="score">0</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="game-info">
+          <p>Набери плитку с числом <strong>2048!</strong></p>
+          <button id="newGame" class="newGame">Новая Игра</button>
+        </div>
+
+        <div class="game-container">
+          <div id="gameOver" class="game-over hidden">Игра Окончена</div>
+          <div class="grid-container">
+            <div class="grid">
+              <div class="grid-row">
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+              </div>
+              <div class="grid-row">
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+              </div>
+              <div class="grid-row">
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+              </div>
+              <div class="grid-row">
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+                <div class="grid-cell"></div>
+              </div>
+            </div>
+
+            <div class="gameTiles">
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <p>Используй стрелки для управления</p>
+        </div>
+
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
